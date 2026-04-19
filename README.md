@@ -277,13 +277,6 @@ If you have an idea about new features please reach out to us on Discord. This i
 
 Language files and translations are stored in `app/Language/* `. Once updates please create a Pull Request. 
 
-### 👥 Community Support
-
-* Documentation [https://docs.leantime.io](https://docs.leantime.io)
-* Community Chat [Discord](https://discord.gg/4zMzJtAq9z)
-* File a bug report [https://github.com/Leantime/leantime/issues/new](https://github.com/Leantime/leantime/issues/new)
-* Translations [https://crowdin.com/project/leantime](https://crowdin.com/project/leantime)
-<br /><br />
 ## ⚖️ LICENSE Exceptions
 
 Leantime is licensed under AGPLv3.
